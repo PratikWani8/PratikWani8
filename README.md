@@ -10,8 +10,6 @@
 - I code because Nobody Does It Better ;)
 - Won 3x Hackathons🏆
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.vercel.app/?username=pratikwani8" alt="GitHub trophies" /></a> </p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
