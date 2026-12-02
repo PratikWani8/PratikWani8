@@ -41,4 +41,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
 </picture>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pranjalparmar23&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=pratikwani8&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
