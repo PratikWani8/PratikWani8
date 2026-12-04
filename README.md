@@ -9,6 +9,9 @@
 ## 📌 About Me
 - I code because Nobody Does It Better ;)
 - Won 3x Hackathons🏆
+<a href="https://user-badge.committers.top/india/pratikwani8">
+        <img src="https://user-badge.committers.top/india/pratikwani8.svg" alt="committers.top badge">
+    </a>
 
 ## 🛠️ Languages & Tools
 
