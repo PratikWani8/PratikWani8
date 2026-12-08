@@ -32,17 +32,6 @@
 > ## Tools
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🏙️ The City I Built This Year
-
-<p align="center">
-  <img
-    src="https://gitcity.natrajx.in/api/svg?username=PratikWani8"
-    width="100%"
-    alt="My GitHub Contribution City"
-  />
-</p>
-
-
 ## 🔗 Connect with Me
 <p align="left"> <a href="https://www.linkedin.com/in/pratik-wani-210b31328" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Pratik Wani's LinkedIn"/></a> <a href="https://pratikwani.vercel.app" target="_blank"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a></p>
 
