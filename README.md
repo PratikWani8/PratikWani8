@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://media.giphy.com/media/NIR44ryYoabcDkQRX9/giphy.gif"
-       width="480"
+       width="720"
        alt="Akaza Infinity Castle GIF">
 </p>
 
