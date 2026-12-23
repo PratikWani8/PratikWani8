@@ -4,7 +4,11 @@
   </a>
 </p>
 
-![Akaza Infinity Castle](https://media.giphy.com/media/NIR44ryYoabcDkQRX9/giphy.gif)
+<p align="center">
+  <img src="https://media.giphy.com/media/NIR44ryYoabcDkQRX9/giphy.gif"
+       width="480"
+       alt="Akaza Infinity Castle GIF">
+</p>
 
 ## 📌 About Me
 - I code because Nobody Does It Better ;)
